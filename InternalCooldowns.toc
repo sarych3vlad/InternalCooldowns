@@ -1,0 +1,13 @@
+## Interface: 30300
+## Title: InternalCooldowns |cffff00001.4|r
+## Title-ruRU: ВнутренниеКулдауны |cffff00001.4|r
+## Notes: Adds Cooldown timers to your trinket/enchants/metas procs
+## Notes-ruRU: Добавляет таймеры перезарядки к вашим аксесуаоам/чарам/особым камням.
+## Author: Сарыч (original - DarhangeR,Ardentvark)
+## Version: |cffff00001.4|r
+## OptionalDeps: Ace3, LibInternalCooldowns-1.1, LibSink-2.0, Bartender4, Forte_Cooldown
+## SavedVariables: InternalCooldownsDB
+
+embeds.xml
+Core.lua
+modules.xml
